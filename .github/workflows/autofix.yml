@@ -1,4 +1,4 @@
-name: Format
+name: autofix.ci
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 jobs:
-  format:
+  autofix:
     runs-on: ubuntu-latest
     permissions:
       contents: write
