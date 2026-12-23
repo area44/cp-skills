@@ -14,9 +14,6 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          fetch-depth: 0
-          ref: ${{ github.head_ref || github.ref }}
 
       - name: Run autofmt
-        uses: area44/autofmt-action@90ca89054d296c4a8847fd3b51206652eb21df53 # v0.2.0
+        uses: area44/workflows/autofix@main
